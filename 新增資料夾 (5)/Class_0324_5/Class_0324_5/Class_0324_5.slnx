@@ -1,0 +1,31 @@
+﻿using System;
+
+public class Student
+{
+    /
+    private int ID;        
+    private string Name;    
+    private Test Score;     
+
+    
+    public Student(int id, string n, int m, int f)
+    {
+        ID = id;
+        Name = n;
+        
+        Score = new Test(m, f);
+    }
+
+    
+    public string GetStudent()
+    {
+        string str;
+     
+        str = "學號: " + ID + " 姓名: " + Name +
+              " 期中: " + Score.GetMid() +
+              " 期末: " + Score.GetFinal() +
+              " 平均: " + Score.GetAvg();
+
+        return str;
+    }
+}
